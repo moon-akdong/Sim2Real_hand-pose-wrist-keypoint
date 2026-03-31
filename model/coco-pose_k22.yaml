@@ -1,0 +1,44 @@
+# Train/val/test sets as 1) dir: path/to/imgs, 2) file: path/to/imgs.txt, or 3) list: [path/to/imgs1, path/to/imgs2, ..]
+path: M:/personalProject/merihand/datasets/merihand_add_datasets/yolo_format_confirm/
+train: train/images # train images (relative to 'path') 4 images
+val: val/images # val images (relative to 'path') 4 images
+test: # test images (optional)
+
+# Keypoints
+kpt_shape: [22, 3] # number of keypoints, number of dims (2 for x,y or 3 for x,y,visible)
+flip_idx: [0, 1, 2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21]
+
+names:
+  0: hand
+
+skeleton:
+  - [0, 1]  # 손목과 엄지의 1번째 관절
+  - [1, 2]  # 엄지의 1번째 관절과 2번째 관절
+  - [2, 3]  # 엄지의 2번째 관절과 3번째 관절
+  
+  - [0, 4]  # 손목과 검지의 1번째 관절
+  - [4, 5]  # 검지의 1번째 관절과 2번째 관절
+  - [5, 6]  # 검지의 2번째 관절과 3번째 관절
+
+  - [0, 7]  # 손목과 중지의 1번째 관절
+  - [7, 8]  # 중지의 1번째 관절과 2번째 관절
+  - [8, 9]  # 중지의 2번째 관절과 3번째 관절
+
+  - [0, 10]  # 손목과 약지의 1번째 관절
+  - [10, 11]  # 약지의 1번째 관절과 2번째 관절
+  - [11, 12]  # 약지의 2번째 관절과 3번째 관절
+
+  - [0, 13]  # 손목과 새끼손가락의 1번째 관절
+  - [13, 14]  # 새끼손가락의 1번째 관절과 2번째 관절
+  - [14, 15]  # 새끼손가락의 2번째 관절과 3번째 관절
+
+  - [1, 4]   # 엄지와 검지 사이의 연결
+  - [1, 7]   # 엄지와 중지 사이의 연결
+  - [1, 10]  # 엄지와 약지 사이의 연결
+  - [1, 13]  # 엄지와 새끼손가락 사이의 연결
+
+  - [4, 7]   # 검지와 중지 사이의 연결
+  - [7, 10]  # 중지와 약지 사이의 연결
+  - [10, 13] # 약지와 새끼손가락 사이의 연결
+
+  - [0,21]
